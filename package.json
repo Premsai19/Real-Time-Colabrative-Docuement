@@ -1,19 +1,26 @@
 {
-  "name": "docuement-editor",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "real-time-collaborative-document",
+  "version": "2.0.0",
+  "description": "Full-stack real-time collaborative document editor powered by React, TipTap, Node.js, Socket.IO, and MongoDB.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build:frontend": "npm --prefix frontend run build"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^5.1.0",
-    "mongoose": "^8.16.1",
-    "socket.io": "^4.8.1"
-  }
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "react",
+    "collaborative-editor",
+    "tiptap",
+    "socketio",
+    "mongodb",
+    "express",
+    "real-time"
+  ],
+  "author": "Premsai",
+  "license": "MIT"
 }
